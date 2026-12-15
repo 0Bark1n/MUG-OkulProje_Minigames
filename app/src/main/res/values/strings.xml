@@ -1,0 +1,75 @@
+<resources>
+    <string name="app_name">MUG Okul Proje - Minigames</string>
+
+    <!-- Genel -->
+    <string name="ana_baslik">Mobil Uygulama Geliştirme - Proje</string>
+    <string name="menuye_don">← Menü</string>
+    <string name="oyun_sec_metin">Oynamak istediğin oyunu seç</string>
+
+    <!-- Oyun İsimleri -->
+    <string name="oyun_xox">XOX</string>
+    <string name="oyun_tkm">Taş-Kağıt-Makas</string>
+    <string name="oyun_kostebek">Köstebek Vurma</string>
+    <string name="oyun_wordle">Mini Wordle</string>
+
+    <!-- Menü Açıklamaları -->
+    <string name="aciklama_xox">Bot ile ızgara oyunu</string>
+    <string name="aciklama_tkm">Bot ile seri sayacı</string>
+    <string name="aciklama_kostebek">3x3 süreli refleks</string>
+    <string name="aciklama_wordle">5 harfli Türkçe tahmin</string>
+
+    <!-- XOX -->
+    <string name="skor_sen">SEN</string>
+    <string name="skor_bot">BOT</string>
+    <string name="xox_kazanan">Kazanan: %1$s</string>
+    <string name="xox_berabere">Berabere</string>
+    <string name="xox_sira_sen">Sıra: Sen (X)</string>
+    <string name="xox_sira_bot">Sıra: Bot (O)</string>
+    <string name="yeni_tur">Yeni Tur</string>
+    <string name="sifirla">Sıfırla</string>
+
+    <!-- TKM -->
+    <string name="tkm_seri">Kazanma Serisi: %1$d</string>
+    <string name="tkm_en_iyi_seri">En İyi Seri: %1$d</string>
+    <string name="tkm_sen">Sen</string>
+    <string name="tkm_bot">Bot</string>
+    <string name="tkm_secim_yap">Seçim yap</string>
+    <string name="tkm_berabere">Berabere!</string>
+    <string name="tkm_kazandin">Kazandın!</string>
+    <string name="tkm_kaybettin">Kaybettin!</string>
+    <string-array name="tkm_secenekler">
+        <item>Taş</item>
+        <item>Kağıt</item>
+        <item>Makas</item>
+    </string-array>
+
+    <!-- Köstebek Vurma -->
+    <string name="kostebek_kalan_sure">Süre: %1$d</string>
+    <string name="kostebek_skor">Skor: %1$d</string>
+    <string name="kostebek_en_iyi">En İyi: %1$d</string>
+    <string name="kostebek_oyun_bitti">Oyun Bitti!</string>
+    <string name="kostebek_basla">Başla</string>
+    <string name="kostebek_yeniden_baslat">Yeniden Başlat</string>
+
+    <!-- Wordle -->
+    <string name="wordle_tebrikler">Tebrikler!</string>
+    <string name="wordle_kaybettiniz">Kaybettiniz! Kelime: %1$s</string>
+    <string name="wordle_tekrar_oyna">Tekrar Oyna</string>
+    <string name="wordle_gecersiz_kelime">Geçersiz kelime!</string>
+
+    <!-- Genişletilmiş Türkçe 5 Harfli Kelimeler (Geçerli Kelime Kontrolü İçin) -->
+    <string-array name="wordle_gecerli_kelimeler">
+        <item>KALEM</item><item>KİTAP</item><item>SEBZE</item><item>KAVUN</item><item>YAZAR</item>
+        <item>SEVGİ</item><item>ŞEHİR</item><item>ÇİÇEK</item><item>SOKAK</item><item>BÖCEK</item>
+        <item>HAYAT</item><item>TABLO</item><item>ÇOCUK</item><item>KÖPEK</item><item>ORMAN</item>
+        <item>MÜZİK</item><item>AKŞAM</item><item>SABAH</item><item>BULUT</item><item>GÜNEŞ</item>
+        <item>DENİZ</item><item>YILDIZ</item><item>ARMUT</item><item>ELMAS</item><item>KADIN</item>
+        <item>ERKEK</item><item>İNSAN</item><item>VÜCUT</item><item>KEMİK</item><item>KANAT</item>
+        <item>TAVUK</item><item>HOROZ</item><item>KAZAN</item><item>TAVAN</item><item>TABAN</item>
+        <item>DUVAR</item><item>DEMİR</item><item>ÇELİK</item><item>BAKIR</item><item>ALTIN</item>
+        <item>GÜMÜŞ</item><item>BEYAZ</item><item>SİYAH</item><item>KIRMI</item><item>PEMBE</item>
+        <item>KAZAK</item><item>HIRKA</item><item>KABAN</item><item>CEKET</item><item>KEMER</item>
+        <item>ÇORAP</item><item>SABUN</item><item>HAVLU</item><item>FIRÇA</item><item>MACUN</item>
+        <item>KAŞIK</item><item>ÇATAL</item><item>BIÇAK</item><item>TABAK</item><item>BARDA</item>
+    </string-array>
+</resources>
